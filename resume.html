@@ -56,11 +56,13 @@
       .credentials{font-size:8.65px;line-height:1.24;gap:2px;margin-top:4px}
     }
   </style>
+<style>@media screen and (max-width:540px){.actions button,.actions a:first-child{display:none}.contact{flex-wrap:wrap}.resume-sheet{overflow-wrap:anywhere}.role-head{flex-wrap:wrap}}
+@media print{body{font-family:Arial,sans-serif}.summary,.role li{font-size:10.5px}.skills-grid{font-size:9.6px}}</style>
 </head>
 <body>
   <nav class="nav">
     <a class="brand" href="index.html">PRODUCT<span>FLIX</span></a>
-    <div class="actions"><a class="button" href="index.html">Back to portfolio</a><button class="button primary" onclick="window.print()">Print / Save PDF</button></div>
+    <div class="actions"><a class="button" href="index.html">Back to portfolio</a><button class="button primary" onclick="window.print()">Print</button><a class="button primary" href="Chirag-Kochar-Resume.pdf" download>Download PDF</a></div>
   </nav>
 
   <main class="page-shell">
@@ -79,7 +81,7 @@
 
       <section>
         <h2 class="section-title">Professional Summary</h2>
-        <p class="summary">Senior Product Manager with 9+ years building financial services, payments, lending, AI automation and enterprise SaaS products. Owns financial infrastructure spanning accounting, reconciliation, disbursements, payment controls and loan-servicing workflows, and leads 0→1 AI products using LLMs, OCR/document intelligence, retrieval/RAG, evals, human-in-the-loop decisioning and auditable workflows. Experienced translating complex operational problems into scalable platforms, measurable business outcomes and trusted customer experiences.</p>
+        <p class="summary">Senior Product Manager with 9+ years across enterprise technology, financial platforms and AI. Led production document verification that cut review time by 75% and owned financial workflows supporting $500M+ in annual transactions.</p>
       </section>
 
       <section>
@@ -97,24 +99,14 @@
         <h2 class="section-title">Professional Experience</h2>
 
         <div class="role">
-          <div class="role-head"><h3>Senior Product Manager, Core Platform — Financial Systems & AI Automation</h3><span class="date">Jan 2025 – Present</span></div>
+          <div class="role-head"><h3>Senior Product Manager, Enterprise AI & Financial Platforms</h3><span class="date">Jan 2025 – Present</span></div>
           <div class="company">ServiceLink (Fidelity National Financial) | B2B Enterprise SaaS & Mortgage Operations</div>
           <ul>
-            <li>Own roadmap and delivery across financial operations, servicing, title, document, client and provider workflows; translate business and operational needs into product requirements, technical specifications, workflows and acceptance criteria across multiple engineering teams.</li>
-            <li>Delivered 30% lower reconciliation effort, 23% faster vendor payment cycles, 8% fewer payment failures and addressed $480K in revenue leakage across high-value disbursement and accounting workflows.</li>
-            <li>Lead a 0→1 AI-assisted document verification product combining deterministic validations, OCR/document intelligence, LLM interpretation, confidence thresholds, exception routing, human overrides and audit trails.</li>
-            <li>Lead title workflow automation spanning configurable rules, external data integrations, document retrieval, structured extraction, automated package assembly, exception routing and human review.</li>
-            <li>Shipped a live B2B client platform for order/product tracking, workflow milestones and status visibility; also authored 40+ SQL queries and reporting views to define operational and financial KPIs.</li>
-          </ul>
-        </div>
-
-        <div class="role">
-          <div class="role-head"><h3>Product Manager, Payments & Checkout Platform</h3><span class="date">May 2022 – Nov 2023</span></div>
-          <div class="company">Publicis Sapient | Global B2B2C Travel Platform</div>
-          <ul>
-            <li>Redesigned global checkout UI and workflow, reducing cart abandonment from 40% to 24% and checkout time from 3 minutes to 90 seconds through a one-page express flow, digital wallets and UPI enablement.</li>
-            <li>Expanded payment capabilities and transaction reliability, generating $4.2M in incremental bookings.</li>
-            <li>Built unified booking orchestration across 8 vendor APIs for flights, hotels and add-ons, reducing booking failure rate from 14% to 5%; automated refunds and self-service cancellations, reducing turnaround from 9 days to 2.3 days.</li>
+            <li>Own the roadmap for financial workflows across eight lines of business and mentor 3–4 junior product managers.</li>
+            <li>Delivered 30% lower reconciliation effort, 23% faster vendor payment cycles, 8% fewer payment failures and identified $480K in revenue leakage across high-value disbursement and accounting workflows.</li>
+            <li>Shipped document verification using OCR, LLMs, deterministic checks and human review. Cut review time 75% and increased mobile adoption from 3% to 45%.</li>
+            <li>Analyzed 258K orders to prioritize title automation across eight divisions and 150K+ annual orders, targeting 70% less manual effort and $1.5M+ in projected annual savings.</li>
+            <li>Launched the B2B client portal, driving 60% self-service adoption and reducing support inquiries by 40%.</li>
           </ul>
         </div>
 
@@ -123,7 +115,17 @@
           <div class="company">LUPR Inc. | Supplier Relationship Management Platform</div>
           <ul>
             <li>Turned supplier-risk and finance workflow problems into a 0→1 AI-first product through 18 buyer interviews, spanning risk scoring, onboarding automation and ERP/payment integrations.</li>
-            <li>Shipped a retrieval-backed assistant over supplier and payment records using embeddings, RAG and cited sources, cutting insight retrieval time by 75% from 2 minutes to 30 seconds.</li>
+            <li>Shipped a retrieval-backed assistant over supplier and payment records using embeddings, RAG and cited sources, cutting insight retrieval time by 75% from 2 minutes to 30 seconds and increasing engagement 30%.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head"><h3>Product Manager, Payments & Checkout Platform</h3><span class="date">May 2022 – Nov 2023</span></div>
+          <div class="company">Publicis Sapient | Global B2B2C Travel Platform</div>
+          <ul>
+            <li>Redesigned global checkout UI and workflow, reducing cart abandonment from 40% to 24% and checkout time from 3 minutes to 90 seconds through a one-page express flow, digital wallets and UPI enablement.</li>
+            <li>Expanded payment capabilities and transaction reliability, generating $4.2M in incremental revenue. Reduced processing costs from 2.8% to 2.3%, saving approximately $600K.</li>
+            <li>Built unified booking orchestration across 8 vendor APIs for flights, hotels and add-ons, reducing booking failure rate from 14% to 5%; automated refunds and self-service cancellations, reducing turnaround from 9 days to 2.3 days.</li>
           </ul>
         </div>
 
@@ -132,7 +134,7 @@
           <div class="company">Capgemini | Industrial IoT, MES & Supply Chain Platforms</div>
           <ul>
             <li>Led MES and IIoT implementations across 50+ manufacturing facilities, integrating enterprise systems, operational data and manufacturing workflows to improve automation, visibility and plant productivity.</li>
-            <li>Managed a team of 5 consultants delivering enterprise-scale predictive-maintenance and operational-automation solutions, reducing unplanned downtime by 12–14%.</li>
+            <li>Managed a team of 5 consultants delivering enterprise-scale predictive-maintenance and operational-automation solutions, reducing equipment downtime by 18%.</li>
           </ul>
         </div>
       </section>
@@ -141,7 +143,7 @@
         <h2 class="section-title">Education</h2>
         <div class="education-item"><strong>Carnegie Mellon University — M.S., Product Management</strong><span>2024</span></div>
         <div class="education-item"><strong>Indian Institute of Management Udaipur — MBA, Global Supply Chain Management</strong><span>2022</span></div>
-        <div class="education-item"><strong>Parul University — B.E., Mechanical Engineering</strong><span>2016</span></div>
+        <div class="education-item"><strong>Gujarat Technological University — B.E., Mechanical Engineering</strong><span>2016</span></div>
       </section>
 
       <section>

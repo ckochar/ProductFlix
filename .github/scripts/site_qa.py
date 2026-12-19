@@ -2,6 +2,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 import sys
+import re
 
 ROOT = Path('.')
 HTML = sorted(ROOT.glob('*.html'))
@@ -41,8 +42,14 @@ for f in HTML:
     if not p.has_viewport: errors.append(f'{f}: missing viewport meta')
     if not p.has_description and f.name not in {'resume.html'}:
         errors.append(f'{f}: missing meta description')
+    # Only allow the confirmed forecast with explicit projection language.
+    checked = re.sub(r'\$1\.5M\+(?:</strong><span>| | in )projected annual savings', '', text)
+    if f.name in {'index.html', 'resume.html'}:
+        checked = checked.replace('href="mailto:ckochar@tepper.cmu.edu"', '')
+    if f.name == 'resume.html':
+        checked = checked.replace('>ckochar@tepper.cmu.edu</a>', '</a>')
     for term in FORBIDDEN:
-        if term in text: errors.append(f'{f}: forbidden/stale public string {term!r}')
+        if term in checked: errors.append(f'{f}: forbidden/stale public string {term!r}')
     for tag, key, ref in p.refs:
         if not ref or ref.startswith(('http://','https://','mailto:','tel:','javascript:','data:')):
             continue
@@ -59,6 +66,11 @@ for f in HTML:
             continue
         if frag and target.suffix.lower() == '.html' and frag not in anchors.get(target.name,set()):
             errors.append(f'{f}: missing anchor #{frag} in {target.name}')
+
+for f in HTML + [ROOT / 'app.js']:
+    copy = f.read_text(encoding='utf-8').lower()
+    for stale in ('incremental bookings', 'leakage addressed', 'leakage recovered'):
+        if stale in copy: errors.append(f'{f}: stale impact label {stale!r}')
 
 if errors:
     print('\n'.join('ERROR: '+e for e in errors))

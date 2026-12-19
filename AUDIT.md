@@ -23,15 +23,15 @@
 10. Final CTA
 
 ## Claims currently treated as portfolio-safe
-- Title Automation: **$1.5M projected annual savings**, 8 LOBs, search + keying automation.
+- Title Automation: **$1.5M+ projected annual savings**, 8 LOBs, search + keying automation.
 - Doc Verify: **$184K annual gross impact**, 4.4 FTE capacity, high-volume document QC.
-- Accounting & Payments: **$500M+ annual disbursements**, −30% reconciliation effort, −23% vendor payment cycle, $480K leakage addressed.
+- Accounting & Payments: **$500M+ annual disbursements**, −30% reconciliation effort, −23% vendor payment cycle, $480K leakage identified.
 - Digital Manufacturing: **50+ plants**.
 - Publicis Reservation System: travel/hospitality booking, checkout, payments and reliability.
 
 ## Remaining launch blockers / decisions
 - Replace visual placeholders in photography, travel, sports, food and portrait pages with a curated set of real media.
-- Add a downloadable resume once the final public resume file is selected.
+- Keep the downloadable resume in sync with resume.html.
 - Decide whether to keep the CMU email address as the public contact or replace it with a long-term personal email.
 - Final legal/confidentiality review of employer metrics and wording before public launch.
 - Optional: replace Google Fonts with self-hosted/system fonts if you want fewer third-party requests.

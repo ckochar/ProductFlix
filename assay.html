@@ -30,6 +30,7 @@
     @media(max-width:900px){.assay-body{grid-template-columns:1fr}.doc-pane{border-right:0;border-bottom:1px solid rgba(255,255,255,.08)}.hero-visual{height:600px}.builder-strip,.decision-list,.build-flow{grid-template-columns:1fr 1fr}}
     @media(max-width:600px){.builder-strip,.decision-list,.build-flow{grid-template-columns:1fr}}
   </style>
+<style>.review-actions a{padding:11px 14px;font-weight:700;border-radius:10px}</style>
 </head>
 <body>
   <nav class="episode-nav">
@@ -41,8 +42,9 @@
     <section class="hero">
       <div>
         <div class="eyebrow">BUILD ARTIFACT · PERSONAL 0→1</div>
-        <h1>I wanted to see how far I could take the idea <em>myself.</em></h1>
-        <p>Assay is my hands-on exploration of AI-assisted post-execution document QC — a portfolio build focused on product experience, governance, deployment and iteration rather than another enterprise case study.</p>
+        <h1>Assay <em>in action</em></h1>
+        <p>I built Assay to test how reviewers handle mortgage document exceptions. Open a sample case, inspect the evidence and see which checks need human judgment.</p>
+        <a class="button" href="https://assay-navy.vercel.app/?workspace=dashboard" target="_blank" rel="noopener noreferrer">Launch sample dashboard ↗</a>
         <div class="meta"><span>Personal Build</span><span>AI + OCR + Rules</span><span>Human-in-the-loop</span><span>Live prototype</span></div>
       </div>
       <div class="hero-visual assay" aria-label="Conceptual Assay document review interface">
@@ -60,7 +62,7 @@
               <div class="check"><b>Notary execution</b><span class="ok">PASS</span></div>
               <div class="check"><b>Date consistency</b><span class="warn">REVIEW</span></div>
               <div class="check"><b>Required document</b><span class="ok">PASS</span></div>
-              <div class="review-actions"><button class="primary">Confirm review</button><button class="ghost">Open evidence</button></div>
+              <div class="review-actions"><a class="primary" href="https://assay-navy.vercel.app/?workspace=dashboard">View cases ↗</a></div>
             </div>
           </div>
         </div>

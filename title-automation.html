@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-base.css">
   <link rel="stylesheet" href="case-study.css" />
   <style>
     :root{--accent:#77b6ff;--accent-2:#c7e1ff;--accent-rgb:119,182,255}
@@ -36,11 +37,20 @@
     @media(max-width:900px){.impact-strip,.manual-grid,.strategy-grid,.decision-grid{grid-template-columns:1fr 1fr}.blueprint{grid-template-columns:1fr}.hero-visual{min-height:430px}.flow-node{width:145px}.n2{left:40%}}
     @media(max-width:640px){.impact-strip,.manual-grid,.strategy-grid,.decision-grid{grid-template-columns:1fr}.hero-visual{min-height:390px}.flow-node{width:126px;padding:11px}.flow-node strong{font-size:12px}.automation-badge{width:105px;height:105px}.automation-badge strong{font-size:21px}}
   </style>
+<style>
+.case-tags{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:#bacce0}
+.case-tags span{border:1px solid #304155;border-radius:18px;padding:6px 10px}
+.impact-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+.impact-strip div{padding:14px}
+.impact-strip strong{font-size:clamp(20px,3vw,26px)}
+.impact-strip span{display:block;margin-top:4px;color:#ccd8ec}
+@media(max-width:650px){.case-hero h1{font-size:min(11vw,46px)}.case-tags{display:none}.blueprint-panel{min-width:0;padding:16px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body class="case-page">
-<header class="case-header">
-  <a class="case-brand" href="index.html"><span>PRODUCT<span>FLIX</span></span><small>by Chirag Kochar</small></a>
-  <nav><a href="index.html#work">Work</a><a href="#strategy">Strategy</a><a href="#impact">Impact</a></nav>
+<header class="site-header case-header">
+  <a class="brand" href="index.html"><span class="brand-main">PRODUCT<span>FLIX</span></span><small class="brand-sub">by Chirag Kochar</small></a>
+  <nav class="case-nav"><a href="index.html#work">Work</a><a href="#strategy">Strategy</a><a href="#impact">Impact</a></nav>
   <a class="back-link" href="index.html">← Back to ProductFlix</a>
 </header>
 <main>
@@ -48,9 +58,9 @@
     <div class="case-hero-copy reveal">
       <div class="eyebrow">FEATURE FILM · ENTERPRISE AUTOMATION</div>
       <h1 class="title-gradient">TITLE WORKFLOW<br>AUTOMATION</h1>
-      <p class="case-lede">I’m leading the product strategy for an automation platform that connects external data sources, document retrieval, structured extraction, workflow rules and human exception handling into one orchestrated experience.</p>
+      <p class="case-lede">I analyzed 258K orders to prioritize title search automation across eight divisions. The MVP connects provider lookup, document retrieval and validation, with exceptions routed to reviewers.</p>
       <div class="case-tags"><span>0→1 Platform</span><span>Workflow Automation</span><span>External Integrations</span><span>Document Intelligence</span><span>Human Review</span></div>
-      <div class="impact-strip"><div><strong>IN BUILD</strong><span>0→1 platform</span></div><div><strong>RULES</strong><span>configurable orchestration</span></div><div><strong>AI</strong><span>structured extraction</span></div><div><strong>HUMAN</strong><span>exception review</span></div></div>
+      <div class="impact-strip"><div><strong>MVP</strong><span>in development</span></div><div><strong>150K+</strong><span>orders per year</span></div><div><strong>70%</strong><span>target reduction in manual effort</span></div><div><strong>$1.5M+</strong><span>projected annual savings</span></div></div>
       <p class="confidential-note"><strong>Case-study note:</strong> This portfolio focuses on product decisions and uses generalized examples; proprietary company, client and implementation details are intentionally omitted.</p>
     </div>
     <div class="hero-visual reveal" aria-label="Conceptual title automation workflow">
@@ -134,7 +144,7 @@
   </section>
 
   <section class="case-section reveal" id="impact">
-    <div class="section-label">05 · MODELED BUSINESS CASE</div><div class="impact-hero"><span>BUSINESS CASE</span><strong>OPERATING LEVERAGE</strong><p>The modeled opportunity comes from reducing repetitive search, data entry and package-production work. The initiative is still being implemented, so modeled opportunity is intentionally separated from realized outcomes.</p></div>
+    <div class="section-label">05 · MODELED BUSINESS CASE</div><div class="impact-hero"><span>BUSINESS CASE</span><strong>$1.5M+ projected annual savings</strong><p>The modeled opportunity comes from reducing repetitive search, data entry and package-production work. The initiative is still being implemented, so modeled opportunity is intentionally separated from realized outcomes.</p></div>
     <div class="impact-grid"><article><strong>Search</strong><span>manual navigation → integrated execution</span></article><article><strong>Extraction</strong><span>manual entry → structured data</span></article><article><strong>Assembly</strong><span>repetitive steps → orchestrated workflow</span></article><article><strong>Exceptions</strong><span>broad manual work → focused review</span></article></div>
   </section>
 
