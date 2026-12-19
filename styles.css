@@ -1,4 +1,4 @@
-@import url('styles-base.css');
+/* Load styles-base.css before this stylesheet. */
 
 /* LOWER HALF POLISH V4 */
 
@@ -131,3 +131,18 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 
 @media(max-width:1000px){#build .lab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#build .lab-card-productflix{grid-column:1/-1;max-width:calc(50% - 8px)}}
 @media(max-width:650px){#build{padding-top:34px!important}#build .lab-grid{grid-template-columns:1fr;gap:14px}#build .lab-card-productflix{grid-column:auto;max-width:none}#build .lab-card{aspect-ratio:1.55}.receipts-section{padding-top:30px!important}}
+
+.direct-links{display:flex;gap:22px;margin-top:12px;font-size:14px;font-weight:700;color:var(--gold)}
+.direct-links a:hover{text-decoration:underline}
+.hiring-card strong{font-size:24px}
+.hiring-card span{display:block;color:#e0e4eb;font-size:12px}
+.hero-actions,.cta-actions{flex-wrap:wrap}
+@media(max-width:620px){
+ .hiring-card{padding:9px 10px;width:154px}
+ .hiring-card small{font-size:8px;margin-bottom:3px}
+ .hiring-card strong{font-size:19px}
+ .hiring-card span{display:block;font-size:10.5px}
+ .hero-actions .button{padding:12px;font-size:14px}
+ .hero-actions #heroSecondary{display:none}
+ .hero-metrics{gap:6px}
+}

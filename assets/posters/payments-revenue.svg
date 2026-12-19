@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<title>Payments and checkout. $4.2M incremental revenue. Abandonment fell from 40% to 24%.</title>
+<defs><radialGradient id="g" cx=".79" cy=".48" r=".66"><stop stop-color="#564126"/><stop offset="1" stop-color="#080b10"/></radialGradient><linearGradient id="b" x2="1" y2="1"><stop stop-color="#344051"/><stop offset="1" stop-color="#0c1016"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<g transform="translate(491 80) rotate(-9 105 140)" stroke="#d3a45b">
+<rect width="207" height="296" rx="22" fill="url(#b)"/>
+<g fill="#f6ebd4" font-family="sans-serif" stroke="none"><text x="22" y="44" font-size="18">Review &amp; pay</text><rect x="21" y="70" width="165" height="79" rx="10" fill="#10151b"/><rect x="36" y="86" width="28" height="19" rx="4" fill="#efc979"/><text x="36" y="134" font-size="17">••••  ••••  0428</text><rect x="21" y="228" width="165" height="43" rx="8" fill="#efc979"/><text x="104" y="256" text-anchor="middle" fill="#10151b" font-size="19">Pay now</text></g>
+<path d="M20 177H186M20 201H112" stroke="#87909a" stroke-width="4"/></g>
+<circle cx="721" cy="260" r="40" stroke="#fac262" stroke-width="3" fill="#131922"/><path d="M703 259l13 13 24-27" fill="none" stroke="#fac262" stroke-width="6"/>
+<g fill="#fff5e0" font-family="Georgia,serif" font-size="58"><text x="43" y="103">PAYMENTS &amp;</text><text x="43" y="168">CHECKOUT</text></g>
+<g font-family="sans-serif"><text x="46" y="252" font-size="49" font-weight="bold" fill="#f9cd80">$4.2M</text><text x="46" y="289" font-size="26" fill="#fff6e5">Incremental revenue</text><path d="M46 321H404" stroke="#947448"/><text x="46" y="370" font-size="24" fill="#eac680">40% → 24% abandonment</text></g></svg>

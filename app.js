@@ -12,7 +12,7 @@ const projects = {
     title: "Reservation System — Travel & Hospitality",
     meta: "Publicis Sapient · Travel · Transaction Platform",
     summary: "Reservation and transaction workflows for a large travel platform, connecting booking journeys, checkout, payments and reliability.",
-    metrics: [["$4.2M", "incremental bookings"], ["40%→24%", "checkout abandonment"], ["Payments", "& checkout"]],
+    metrics: [["$4.2M", "incremental revenue"], ["40%→24%", "checkout abandonment"], ["Payments", "& checkout"]],
     problem: "Reservation experiences break when availability, checkout, payment and operational states fall out of sync.",
     role: "Product management across transaction journeys, integrations, payment reliability and traveler experience.",
     accent: "blue"
@@ -30,7 +30,7 @@ const projects = {
     title: "Document Verification",
     meta: "2026 · Enterprise AI · Regulated Operations · In Production",
     summary: "AI-assisted verification that combines deterministic rules, document intelligence and human review to reduce repetitive manual QC in a regulated workflow.",
-    metrics: [["Rules-first", "deterministic checks"], ["AI-assisted", "interpretation"], ["Human review", "exceptions"]],
+    metrics: [["75%", "less review time"], ["AI-assisted", "interpretation"], ["Human review", "exceptions"]],
     problem: "High-volume verification required people to repeatedly locate evidence before making decisions, even when many conditions could be handled more systematically.",
     role: "Product lead across discovery, workflow design, governance, human-in-the-loop controls and cross-functional execution.",
     accent: "gold"
@@ -39,7 +39,7 @@ const projects = {
     title: "Title Workflow Automation",
     meta: "2026 · Enterprise Automation · In Build",
     summary: "A configurable workflow platform connecting external data sources, automated retrieval, structured extraction, exception routing and human review.",
-    metrics: [["0→1", "platform"], ["Rules + AI", "orchestration"], ["Human review", "exceptions"]],
+    metrics: [["$1.5M+", "projected annual savings"], ["70%", "target reduction in manual effort"], ["Human review", "exceptions"]],
     problem: "A fragmented production workflow relied on repeated search, document retrieval, data interpretation and manual handoffs.",
     role: "Product strategy, workflow architecture, integration design, automation roadmap and exception-model ownership.",
     accent: "blue"
@@ -66,7 +66,7 @@ const projects = {
     title: "Payments & Checkout",
     meta: "Fintech · Consumer · Shipped",
     summary: "Checkout and payment reliability improvements for a large travel platform, focused on authorization, failure reduction and transaction experience.",
-    metrics: [["$4.2M", "incremental bookings · realized"], ["40%→24%", "checkout abandonment · realized"], ["Payments", "& checkout"]],
+    metrics: [["$4.2M", "incremental revenue · realized"], ["40%→24%", "checkout abandonment · realized"], ["Payments", "& checkout"]],
     problem: "Payment failures and transaction friction were directly affecting conversion, support load and traveler trust.",
     role: "Product management across payment flows, integrations, reliability and checkout experience.",
     accent: "blue"
@@ -189,10 +189,10 @@ const shelfOrderByMode = {
   explore: ["work", "think", "build", "career", "metrics", "life", "receipts", "about"]
 };
 const modeConfig = {
-  hiring: { label:"Hiring Chirag", description:"Work, impact and career — the recruiter cut.", eyebrow:"★ HIRING CUT", title:"<span>CHIRAG</span> KOCHAR", hero:"Senior Product Manager building AI-enabled enterprise products, financial platforms and workflow automation.", metrics:["9+ years","$4.2M incremental bookings","0→1 AI products"], primary:["▶ View Featured Work","#work"], secondary:["→ My Journey","product-journey.html"], meta:"Senior Product Manager • AI · Platforms · Payments • Dallas–Fort Worth, TX", headings:{work:"Featured Work",metrics:"Impact & Scale",career:"How I Got Here",think:"How I Think",build:"Built, Not Just Managed",life:"Beyond Product"}, workOrder:["accounting-payments","doc-verify","payments-checkout","title-automation","assay","client-platform"], thinkOrder:["decision-simulator","if-i-were-pm","product-teardowns","ai-product-copilot"] },
+  hiring: { label:"Hiring Chirag", description:"Work, impact and career — the recruiter cut.", eyebrow:"★ SENIOR PRODUCT MANAGER", title:"<span>CHIRAG</span> KOCHAR", hero:"I build AI and financial products that help teams verify mortgage documents, reconcile payments and simplify checkout.", metrics:["9+ years","Carnegie Mellon","IIM Udaipur"], primary:["▶ View Featured Work","#work"], secondary:["→ My Journey","product-journey.html"], meta:"Dallas–Fort Worth, TX", headings:{work:"Featured Work",metrics:"Impact & Scale",career:"How I Got Here",think:"How I Think",build:"Built, Not Just Managed",life:"Beyond Product"}, workOrder:["doc-verify","accounting-payments","payments-checkout","title-automation","assay","client-platform"], thinkOrder:["decision-simulator","if-i-were-pm","product-teardowns","ai-product-copilot"] },
   ai: { label:"Product × AI", description:"AI products, product judgment and how I design for trust.", eyebrow:"✦ PRODUCT × AI", title:"<span>RULES × AI</span> × HUMAN", hero:"AI becomes useful when it understands where certainty ends and judgment begins. I design AI-assisted workflows around deterministic rules, model interpretation, human review and evidence.", metrics:["Rules-first","AI-assisted interpretation","Human-in-the-loop"], primary:["▶ Explore AI Work","#work"], secondary:["✦ Try Product Thinking","#think"], meta:"Document Intelligence • Workflow Automation • Evidence & Auditability", headings:{work:"AI Products",metrics:"Impact & Scale",career:"My Journey to AI",think:"Try My Product Thinking",build:"AI Experiments",life:"Beyond Product"}, workOrder:["doc-verify","title-automation","assay","accounting-payments","client-platform","payments-checkout"], thinkOrder:["decision-simulator","ai-product-copilot","if-i-were-pm","product-teardowns"] },
   building: { label:"Building", description:"Prototypes, experiments and ideas turned into working experiences.", eyebrow:"⌁ BUILDING", title:"<span>MAKE IT.</span> TEST IT.", hero:"Sometimes the fastest way to understand a product idea is to make something. This cut prioritizes prototypes, interactive experiments and hands-on product work.", metrics:["Concept → prototype","Interactive experiments","Build to learn"], primary:["▶ See What I Built","#build"], secondary:["i View Assay","assay.html"], meta:"Prototypes • Experiments • Side Projects • Product Judgment", headings:{work:"Professional Products",metrics:"Impact & Scale",career:"The Experience Behind the Builds",think:"Interactive Experiments",build:"Things I Built",life:"Life Outside the Lab"}, workOrder:["assay","doc-verify","title-automation","accounting-payments","client-platform","payments-checkout"], thinkOrder:["ai-product-copilot","decision-simulator","if-i-were-pm","product-teardowns"] },
-  life: { label:"Life", description:"Photography, travel, sport, food and the human side.", eyebrow:"◒ LIFE", title:"<span>BEYOND</span> THE ROADMAP", hero:"Products are what I build. Travel, photography, sport, food and style are what keep the rest of the story interesting.", metrics:["Photography","Travel","Sport · Food · Style"], primary:["▶ Through My Lens","through-my-lens.html"], secondary:["i Passport Mode","passport-mode.html"], meta:"Photography • Travel • Sports • Food • Style", headings:{work:"Back to the Day Job",metrics:"Impact & Scale",career:"How I Got Here",think:"How I Think",build:"Things I Build",life:"Life, Apparently"}, workOrder:["accounting-payments","doc-verify","title-automation","assay","payments-checkout","client-platform"], thinkOrder:["product-teardowns","if-i-were-pm","decision-simulator","ai-product-copilot"] },
+  life: { label:"Life", description:"Photography, travel, sport, food and the human side.", eyebrow:"◒ LIFE", title:"<span>BEYOND</span> THE ROADMAP", hero:"Products are what I build. Travel, photography, sport, food and style are what keep the rest of the story interesting.", metrics:["Photography","Travel","Sport · Food · Style"], primary:["▶ Through My Lens","through-my-lens.html"], secondary:["i Passport Mode","passport-mode.html"], meta:"Photography • Travel • Sports • Food • Style", headings:{work:"Back to the Day Job",metrics:"Impact & Scale",career:"How I Got Here",think:"How I Think",build:"Things I Build",life:"Life, Apparently"}, workOrder:["doc-verify","accounting-payments","title-automation","assay","payments-checkout","client-platform"], thinkOrder:["product-teardowns","if-i-were-pm","decision-simulator","ai-product-copilot"] },
   explore: { label:"Just Explore", description:"The director’s cut — everything in editorial order.", eyebrow:"★ PRODUCTFLIX", title:"<span>PRODUCTS.</span> EXPERIMENTS. STORIES. LIFE.", hero:"A portfolio built like a catalog: enterprise products, AI experiments, product thinking and the life around all of it.", metrics:["Work","Think · Build","Life"], primary:["▶ Start Exploring","#work"], secondary:["✦ Product Thinking","#think"], meta:"One catalog • Multiple stories • Pick your path", headings:{work:"Featured Work",metrics:"Impact & Scale",career:"Across Industries",think:"How I Think",build:"Built, Not Just Managed",life:"Beyond Product"}, workOrder:["doc-verify","title-automation","accounting-payments","assay","payments-checkout","client-platform"], thinkOrder:["decision-simulator","ai-product-copilot","if-i-were-pm","product-teardowns"] }
 };
 const shelfContainer = document.getElementById("shelfContainer");
@@ -202,8 +202,35 @@ const workRow = document.getElementById("workRow");
 const thinkRow = document.getElementById("thinkRow");
 function reorderRow(row, ids){ if(!row)return; ids.forEach(id=>{const card=row.querySelector('[data-id="'+id+'"]'); if(card)row.appendChild(card);}); }
 function setShelfHeading(key,text){ const section=shelfSections.find(s=>s.dataset.shelf===key); const heading=section?.querySelector(".section-heading h2"); if(heading&&text)heading.textContent=text; }
+// Personal photos are only needed for their selected hero or the Life shelf.
+function loadLifeShelf() {
+  document.querySelectorAll("[data-photo]").forEach(card => {
+    card.style.setProperty("--life-image", 'url("' + card.dataset.photo + '")');
+  });
+}
+if ("IntersectionObserver" in window) {
+  const photos = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      loadLifeShelf();
+      photos.disconnect();
+    }
+  }, {rootMargin:"300px"});
+  photos.observe(document.getElementById("life"));
+} else loadLifeShelf();
+
 function applyMode(mode,{updateUrl=true,animate=true}={}){
   if(!modeConfig[mode])mode="hiring"; const config=modeConfig[mode]; document.body.dataset.mode=mode;
+  if (mode === "life") {
+    document.querySelectorAll(".life-hero-photo img[data-src]").forEach(img => {
+      img.src = img.dataset.src;
+      img.removeAttribute("data-src");
+    });
+    loadLifeShelf();
+  }
+  if (mode === "explore") {
+    const tile = document.querySelector("[data-explore]");
+    tile.style.setProperty("--explore-image", 'url("' + tile.dataset.explore + '")');
+  }
   modeTabs.forEach(tab=>{const active=tab.dataset.mode===mode;tab.classList.toggle("is-active",active);tab.setAttribute("aria-selected",active?"true":"false");});
   document.getElementById("activeModeLabel").textContent=config.label; document.getElementById("modeDescription").textContent=config.description;
   const icon=mode==="ai"?"✦":mode==="building"?"⌁":mode==="life"?"◒":"★"; document.getElementById("heroEyebrow").innerHTML='<span>'+icon+'</span> '+config.eyebrow.replace(/^[★✦⌁◒]\s*/,"");
