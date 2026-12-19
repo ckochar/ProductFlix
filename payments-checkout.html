@@ -1,8 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b0e"><title>Payments & Checkout — ProductFlix</title><meta name="description" content="A ProductFlix case study on checkout conversion, payment reliability and transaction experience for a large travel platform."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="episode.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b0e"><title>Payments & Checkout — ProductFlix</title><meta name="description" content="A ProductFlix case study on checkout conversion, payment reliability and transaction experience for a large travel platform."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="episode.css"><style>
+ .hero h1{font-size:clamp(39px,5.2vw,76px)}
+ .evidence{min-width:0;margin:0;border:1px solid #39404c;background:linear-gradient(145deg,#1c2632,#0e1219);border-radius:20px;padding:clamp(20px,3vw,42px);box-shadow:0 18px 55px #0003}
+ .evidence figcaption{color:var(--gold);letter-spacing:.1em;font-weight:700;text-transform:uppercase;font-size:11px}
+ .evidence strong{display:block;font-size:clamp(25px,3.6vw,55px);letter-spacing:-.04em;margin:10px 0 24px}
+ .evidence p{font-size:14px;margin:22px 0 0;border-top:1px solid #ffffff22;padding-top:17px}
+ .comparison div,.milestones li{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px}
+ .track{height:12px;background:#ffffff12;margin:10px 0 20px;border-radius:8px}
+ .track i{height:100%;background:#abbcd0;border-radius:8px}
+ .track:last-child i{background:var(--gold)}
+ .milestones{padding:0;margin:0}
+ .milestones li{justify-content:flex-start;padding:12px 0}
+ .milestones li::before{content:"";width:10px;height:10px;flex-shrink:0;background:#7dcfb0;border-radius:50%}
+ .milestones li:nth-child(2)::before{background:var(--gold)}
+ .milestones li:last-child::before{background:#707d90}
+ .milestones small{margin-left:auto;color:#c9d5e4;white-space:nowrap}
+ @media(max-width:420px){.milestones li{font-size:13px}.comparison div{font-size:14px}}
+ .metric strong{font-size:clamp(23px,2.45vw,38px)}
+ .hero>div,.metric,.card{min-width:0}
+ @media(max-width:650px){.hero{padding-top:104px}.section{padding-block:44px}.metric{padding:20px}.hero h1{overflow-wrap:anywhere}}
+ </style></head><body>
 <nav class="episode-nav"><a class="episode-brand" href="index.html">PRODUCT<span>FLIX</span></a><a class="back" href="index.html#work">← Back to Featured Work</a></nav>
-<header class="hero"><div><div class="eyebrow">PUBLICIS SAPIENT · PAYMENTS & CHECKOUT</div><h1>REMOVE FRICTION.<em>MOVE REVENUE.</em></h1><p>I worked on checkout and payment journeys for a large travel platform, improving conversion by treating authorization, failure recovery and transaction clarity as one product problem.</p><div class="meta"><span>SHIPPED</span><span>$4.2M incremental revenue</span><span>40%→24% abandonment</span><span>Payments + checkout</span></div></div><div class="hero-visual"><div class="route"></div><div class="ticket a"><small>CART</small><strong>READY</strong></div><div class="ticket b"><small>PAYMENT</small><strong>AUTHORIZED</strong></div><div class="checkout"><small>CHECKOUT FLOW</small><i></i><i></i><i></i><b>REVIEW & PAY</b></div></div></header>
-<section class="section"><div class="section-inner"><div class="kicker">THE PRODUCT PROBLEM</div><h2>Checkout friction was not just a UX issue. It was a revenue issue.</h2><p class="lead">Customers could reach checkout with strong purchase intent and still drop because payment states, failure handling and recovery paths introduced uncertainty. The opportunity was to simplify the journey while improving the reliability of the transaction underneath it.</p><div class="three"><article class="card"><span>01 · CONVERSION</span><h3>Reduce abandonment</h3><p>Remove avoidable friction from the final steps of the reservation journey and make required actions easier to understand.</p></article><article class="card"><span>02 · RELIABILITY</span><h3>Design for payment states</h3><p>Treat authorization, decline, retry and confirmation states as first-class product experiences rather than technical edge cases.</p></article><article class="card"><span>03 · RECOVERY</span><h3>Preserve customer intent</h3><p>When a payment fails, help the traveler recover without forcing them to reconstruct the entire reservation.</p></article></div></div></section>
-<section class="section"><div class="section-inner"><div class="kicker">HOW I APPROACHED IT</div><h2>Optimize the transaction system, not only the checkout screen.</h2><div class="decision"><div class="quote">“A failed authorization is a product moment before it becomes a support ticket.”</div><ul><li><b>Map the end-to-end funnel:</b> identify where intent was lost between cart, payment and confirmation.</li><li><b>Separate user friction from transaction failure:</b> diagnose experience problems and payment-system problems differently.</li><li><b>Make recovery explicit:</b> give customers clear next actions when a payment or downstream state changes.</li><li><b>Use business outcomes:</b> measure successful bookings and abandonment, not only interface engagement.</li></ul></div></div></section>
-<section class="section"><div class="section-inner"><div class="kicker">REALIZED IMPACT</div><h2>Better transaction design translated into measurable booking outcomes.</h2><div class="metric-grid"><div class="metric"><strong>$4.2M</strong><span>incremental revenue · realized</span></div><div class="metric"><strong>40%→24%</strong><span>checkout abandonment · realized</span></div><div class="metric"><strong>SHIPPED</strong><span>checkout + payment improvements</span></div></div></div></section>
-<section class="cta"><h2>The lesson I carried forward.</h2><p>Money movement is a product experience. Reliability, recovery and trust matter as much as the happy-path interface.</p><a class="button" href="product-journey.html">See the full Product Journey →</a></section>
+<header class="hero"><div><div class="eyebrow">PUBLICIS SAPIENT · PAYMENTS & CHECKOUT</div><h1>From three pages <em>to one checkout.</em></h1><p>I owned checkout and payments for a travel platform serving 26K+ users. We cut checkout time in half and reduced abandonment from 40% to 24%.</p><div class="meta"><span>$4.2M incremental revenue</span><span>~$600K processing savings</span></div></div><figure class="evidence">
+  <figcaption>Checkout abandonment</figcaption>
+  <strong>40% → 24%</strong>
+  <div class="comparison">
+    <div><span>Three pages</span><b>40%</b></div><div class="track"><i style="width:40%"></i></div>
+    <div><span>Express checkout</span><b>24%</b></div><div class="track"><i style="width:24%"></i></div>
+  </div>
+  <p>16 percentage points lower · 40% relative reduction</p>
+</figure></header>
+
+<section class="section">
+<div class="section-inner"><div class="kicker">PRODUCT DECISIONS</div><h2>Where did travelers lose their booking?</h2><p class="lead">A traveler leaving the payment page and a vendor failing to confirm a reservation can look identical in a conversion report. I separated those problems so we could measure whether each change worked.</p><div class="three">
+    <article class="card"><span>01</span><h3>Simplify checkout</h3><p>I consolidated three pages into one express flow. We tracked completion time and abandonment to see whether travelers could finish with fewer steps.</p></article>
+    <article class="card"><span>02</span><h3>Expand payment choice</h3><p>We added digital wallets and UPI. I tracked payment adoption alongside processing costs because growth in one payment method changes the cost of each transaction.</p></article>
+    <article class="card"><span>03</span><h3>Follow the confirmation</h3><p>I brought eight vendor APIs into one booking flow for flights, hotels and add-ons. We tracked booking failures separately from checkout abandonment.</p></article></div></div>
+</section>
+
+<section class="section">
+<div class="section-inner"><div class="kicker">BEFORE AND AFTER</div><h2>Abandonment fell by 16 percentage points.</h2><div class="metric-grid">
+    <div class="metric"><strong>3 min → 90 sec</strong><span>Checkout completion time</span></div>
+    <div class="metric"><strong>40% → 24%</strong><span>Checkout abandonment</span></div>
+    <div class="metric"><strong>14% → 5%</strong><span>Booking failures</span></div>
+    <div class="metric"><strong>2.8% → 2.3%</strong><span>Payment processing cost</span></div>
+    <div class="metric"><strong>+6.5 pp</strong><span>Digital payment adoption</span></div>
+    <div class="metric"><strong>9 → 2.3 days</strong><span>Refund and cancellation turnaround</span></div></div></div>
+</section>
+
+<section class="section">
+<div class="section-inner"><div class="kicker">COMMERCIAL RESULTS</div><h2>$4.2M in incremental revenue</h2><p class="lead">Expanding payment options and improving transaction reliability contributed to revenue growth. Separately, a 50 basis point reduction in processing costs saved approximately $600K.</p></div>
+</section>
+<section class="cta"><h2>What happens after payment?</h2><a class="button" href="accounting-payments.html">Explore vendor payments →</a>
+</section>
 </body></html>
