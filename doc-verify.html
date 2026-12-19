@@ -94,9 +94,9 @@
       <div class="case-section-label">02 · DISCOVERY</div>
       <div class="case-grid discovery-grid">
         <div class="case-copy-block">
-          <h2>The breakthrough wasn't “use AI.” It was finding where AI was unnecessary.</h2>
-          <p>Working with operations, I decomposed the verification workflow into repeatable decision types. The key insight was that many conditions did not need AI at all.</p>
-          <p>That changed the solution architecture. Instead of asking a model to judge everything, deterministic validation could remain explicit and auditable while AI handled variable document interpretation and ambiguity.</p>
+          <h2>Which checks could we trust to a rule?</h2>
+          <p>I worked with Operations to break a document review into individual checks. Comparing two dates is straightforward once the dates are known. Finding the right date on a form with several signatures takes interpretation.</p>
+          <p>Engineering and I decided where to use each approach. A model could locate evidence across changing layouts. Rules could compare the extracted values. When evidence conflicted, the reviewer needed the source and the reason for escalation.</p>
         </div>
         <div class="insight-card">
           <span>DISCOVERY PRINCIPLE</span>
@@ -190,10 +190,10 @@
             <div class="check pass"><i>✓</i><div><strong>Execution date</strong><small>Matches package date</small></div></div>
             <div class="check review"><i>!</i><div><strong>Execution evidence</strong><small>Low-confidence field · review requested</small></div></div>
             <div class="evidence-box"><span>WHY THIS WAS FLAGGED</span><p>The notary commission text is partially obscured. Verify evidence before approving.</p></div>
-            <div class="review-actions"><button>Confirm exception</button><button>Override & approve</button></div>
+            <div class="review-actions"><button disabled>Confirm exception</button><button disabled>Override &amp; approve</button></div>
           </div>
         </div>
-        <p class="prototype-note">Conceptualized portfolio UI — not a production screenshot.</p>
+        <p class="prototype-note">Illustrative interface. The confidence score and document details are sample data.</p>
       </div>
     </section>
 
@@ -210,7 +210,7 @@
 
     <section class="case-section rollout-section" id="rollout">
       <div class="case-section-label">06 · ROLLOUT</div><div class="case-grid two-col">
-        <div class="case-copy-block"><h2>Roll out by uncertainty, not by ambition.</h2><p>I favored a staged rollout that began with more structured workflows and progressively introduced higher-variation scenarios. Each phase was intended to validate accuracy, exception behavior and reviewer trust before expanding automation coverage.</p></div>
+        <div class="case-copy-block"><h2>Start with the most predictable documents.</h2><p>I favored a staged rollout that began with more structured workflows and progressively introduced higher-variation scenarios. Each phase was intended to validate accuracy, exception behavior and reviewer trust before expanding automation coverage.</p></div>
         <div class="rollout-rail"><div class="rollout-step active"><b>01</b><span>Structured flows</span><small>Validate accuracy and evidence</small></div><div class="rollout-step"><b>02</b><span>Broader variation</span><small>Expand document and exception diversity</small></div><div class="rollout-step"><b>03</b><span>Higher ambiguity</span><small>Scale only after trust is established</small></div></div>
       </div>
     </section>

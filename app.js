@@ -64,7 +64,7 @@ const projects = {
   },
   "payments-checkout": {
     title: "Payments & Checkout",
-    meta: "Fintech · Consumer · Shipped",
+    meta: "Publicis Sapient · Travel payments · Shipped",
     summary: "Checkout and payment reliability improvements for a large travel platform, focused on authorization, failure reduction and transaction experience.",
     metrics: [["$4.2M", "incremental revenue · realized"], ["40%→24%", "checkout abandonment · realized"], ["Payments", "& checkout"]],
     problem: "Payment failures and transaction friction were directly affecting conversion, support load and traveler trust.",
@@ -75,7 +75,7 @@ const projects = {
     title: "Client Platform",
     meta: "B2B · Enterprise Platform · Shipped",
     summary: "A client-facing platform experience for mortgage servicing workflows, visibility and operational coordination.",
-    metrics: [["B2B", "platform"], ["Workflow", "visibility"], ["CX", "focus"]],
+    metrics: [["60%", "self-service adoption"], ["−40%", "support inquiries"], ["B2B", "client portal"]],
     problem: "Clients needed clearer visibility into high-friction operational workflows without depending on fragmented communication.",
     role: "Product ownership across client experience, workflow visibility and platform modernization.",
     accent: "blue"
@@ -190,7 +190,7 @@ const shelfOrderByMode = {
 };
 const modeConfig = {
   hiring: { label:"Hiring Chirag", description:"Work, impact and career — the recruiter cut.", eyebrow:"★ SENIOR PRODUCT MANAGER", title:"<span>CHIRAG</span> KOCHAR", hero:"I build AI and financial products that help teams verify mortgage documents, reconcile payments and simplify checkout.", metrics:["9+ years","Carnegie Mellon","IIM Udaipur"], primary:["▶ View Featured Work","#work"], secondary:["→ My Journey","product-journey.html"], meta:"Dallas–Fort Worth, TX", headings:{work:"Featured Work",metrics:"Impact & Scale",career:"How I Got Here",think:"How I Think",build:"Built, Not Just Managed",life:"Beyond Product"}, workOrder:["doc-verify","accounting-payments","payments-checkout","title-automation","assay","client-platform"], thinkOrder:["decision-simulator","if-i-were-pm","product-teardowns","ai-product-copilot"] },
-  ai: { label:"Product × AI", description:"AI products, product judgment and how I design for trust.", eyebrow:"✦ PRODUCT × AI", title:"<span>RULES × AI</span> × HUMAN", hero:"AI becomes useful when it understands where certainty ends and judgment begins. I design AI-assisted workflows around deterministic rules, model interpretation, human review and evidence.", metrics:["Rules-first","AI-assisted interpretation","Human-in-the-loop"], primary:["▶ Explore AI Work","#work"], secondary:["✦ Try Product Thinking","#think"], meta:"Document Intelligence • Workflow Automation • Evidence & Auditability", headings:{work:"AI Products",metrics:"Impact & Scale",career:"My Journey to AI",think:"Try My Product Thinking",build:"AI Experiments",life:"Beyond Product"}, workOrder:["doc-verify","title-automation","assay","accounting-payments","client-platform","payments-checkout"], thinkOrder:["decision-simulator","ai-product-copilot","if-i-were-pm","product-teardowns"] },
+  ai: { label:"Product × AI", description:"AI products, product judgment and how I design for trust.", eyebrow:"✦ PRODUCT × AI", title:"<span>RULES × AI</span> × HUMAN", hero:"I’m Chirag Kochar. I led a document verification product that cut review time by 75% while keeping uncertain cases with human reviewers.", metrics:["Rules-first","AI-assisted interpretation","Human-in-the-loop"], primary:["▶ Explore AI Work","#work"], secondary:["✦ Try Product Thinking","#think"], meta:"Document Intelligence • Workflow Automation • Evidence & Auditability", headings:{work:"AI Products",metrics:"Impact & Scale",career:"My Journey to AI",think:"Try My Product Thinking",build:"AI Experiments",life:"Beyond Product"}, workOrder:["doc-verify","title-automation","assay","accounting-payments","client-platform","payments-checkout"], thinkOrder:["decision-simulator","ai-product-copilot","if-i-were-pm","product-teardowns"] },
   building: { label:"Building", description:"Prototypes, experiments and ideas turned into working experiences.", eyebrow:"⌁ BUILDING", title:"<span>MAKE IT.</span> TEST IT.", hero:"Sometimes the fastest way to understand a product idea is to make something. This cut prioritizes prototypes, interactive experiments and hands-on product work.", metrics:["Concept → prototype","Interactive experiments","Build to learn"], primary:["▶ See What I Built","#build"], secondary:["i View Assay","assay.html"], meta:"Prototypes • Experiments • Side Projects • Product Judgment", headings:{work:"Professional Products",metrics:"Impact & Scale",career:"The Experience Behind the Builds",think:"Interactive Experiments",build:"Things I Built",life:"Life Outside the Lab"}, workOrder:["assay","doc-verify","title-automation","accounting-payments","client-platform","payments-checkout"], thinkOrder:["ai-product-copilot","decision-simulator","if-i-were-pm","product-teardowns"] },
   life: { label:"Life", description:"Photography, travel, sport, food and the human side.", eyebrow:"◒ LIFE", title:"<span>BEYOND</span> THE ROADMAP", hero:"Products are what I build. Travel, photography, sport, food and style are what keep the rest of the story interesting.", metrics:["Photography","Travel","Sport · Food · Style"], primary:["▶ Through My Lens","through-my-lens.html"], secondary:["i Passport Mode","passport-mode.html"], meta:"Photography • Travel • Sports • Food • Style", headings:{work:"Back to the Day Job",metrics:"Impact & Scale",career:"How I Got Here",think:"How I Think",build:"Things I Build",life:"Life, Apparently"}, workOrder:["doc-verify","accounting-payments","title-automation","assay","payments-checkout","client-platform"], thinkOrder:["product-teardowns","if-i-were-pm","decision-simulator","ai-product-copilot"] },
   explore: { label:"Just Explore", description:"The director’s cut — everything in editorial order.", eyebrow:"★ PRODUCTFLIX", title:"<span>PRODUCTS.</span> EXPERIMENTS. STORIES. LIFE.", hero:"A portfolio built like a catalog: enterprise products, AI experiments, product thinking and the life around all of it.", metrics:["Work","Think · Build","Life"], primary:["▶ Start Exploring","#work"], secondary:["✦ Product Thinking","#think"], meta:"One catalog • Multiple stories • Pick your path", headings:{work:"Featured Work",metrics:"Impact & Scale",career:"Across Industries",think:"How I Think",build:"Built, Not Just Managed",life:"Beyond Product"}, workOrder:["doc-verify","title-automation","accounting-payments","assay","payments-checkout","client-platform"], thinkOrder:["decision-simulator","ai-product-copilot","if-i-were-pm","product-teardowns"] }
@@ -198,6 +198,12 @@ const modeConfig = {
 const shelfContainer = document.getElementById("shelfContainer");
 const shelfSections = [...document.querySelectorAll("[data-shelf]")];
 const modeTabs = [...document.querySelectorAll(".mode-tab")];
+const modeSelect = document.getElementById("modeSelect");
+modeTabs.forEach(tab => modeSelect.add(new Option(tab.textContent, tab.dataset.mode)));
+modeSelect.addEventListener("change", () => {
+  applyMode(modeSelect.value);
+  window.scrollTo({top:0});
+});
 const workRow = document.getElementById("workRow");
 const thinkRow = document.getElementById("thinkRow");
 function reorderRow(row, ids){ if(!row)return; ids.forEach(id=>{const card=row.querySelector('[data-id="'+id+'"]'); if(card)row.appendChild(card);}); }
@@ -220,6 +226,7 @@ if ("IntersectionObserver" in window) {
 
 function applyMode(mode,{updateUrl=true,animate=true}={}){
   if(!modeConfig[mode])mode="hiring"; const config=modeConfig[mode]; document.body.dataset.mode=mode;
+  modeSelect.value = mode;
   if (mode === "life") {
     document.querySelectorAll(".life-hero-photo img[data-src]").forEach(img => {
       img.src = img.dataset.src;
@@ -231,7 +238,7 @@ function applyMode(mode,{updateUrl=true,animate=true}={}){
     const tile = document.querySelector("[data-explore]");
     tile.style.setProperty("--explore-image", 'url("' + tile.dataset.explore + '")');
   }
-  modeTabs.forEach(tab=>{const active=tab.dataset.mode===mode;tab.classList.toggle("is-active",active);tab.setAttribute("aria-selected",active?"true":"false");});
+  modeTabs.forEach(tab=>{const active=tab.dataset.mode===mode;tab.classList.toggle("is-active",active);tab.setAttribute("aria-pressed",active?"true":"false");});
   document.getElementById("activeModeLabel").textContent=config.label; document.getElementById("modeDescription").textContent=config.description;
   const icon=mode==="ai"?"✦":mode==="building"?"⌁":mode==="life"?"◒":"★"; document.getElementById("heroEyebrow").innerHTML='<span>'+icon+'</span> '+config.eyebrow.replace(/^[★✦⌁◒]\s*/,"");
   document.getElementById("hero-title").innerHTML=config.title; document.getElementById("heroDescription").textContent=config.hero;
@@ -239,10 +246,10 @@ function applyMode(mode,{updateUrl=true,animate=true}={}){
   const primary=document.getElementById("heroPrimary"),secondary=document.getElementById("heroSecondary"); primary.innerHTML=config.primary[0];primary.href=config.primary[1];secondary.innerHTML=config.secondary[0];secondary.href=config.secondary[1];document.getElementById("heroMeta").textContent=config.meta;
   Object.entries(config.headings).forEach(([key,text])=>setShelfHeading(key,text)); reorderRow(workRow,config.workOrder); reorderRow(thinkRow,config.thinkOrder);
   const anchor=shelfContainer.querySelector(".final-cta"); shelfOrderByMode[mode].forEach(key=>{const section=shelfSections.find(s=>s.dataset.shelf===key);if(section)shelfContainer.insertBefore(section,anchor);});
-  if(animate){document.getElementById("modeHero").animate([{opacity:.72},{opacity:1}],{duration:280,easing:"ease-out"});shelfSections.slice(0,4).forEach((section,i)=>section.animate([{opacity:.35,transform:"translateY(8px)"},{opacity:1,transform:"translateY(0)"}],{duration:260+i*45,easing:"cubic-bezier(.2,.8,.2,1)"}));}
-  if(updateUrl){const url=new URL(window.location.href);if(mode==="hiring")url.searchParams.delete("mode");else url.searchParams.set("mode",mode);history.replaceState({mode},"",url);try{localStorage.setItem("productflix-mode",mode)}catch(_){}}
+  if(animate && !matchMedia("(prefers-reduced-motion: reduce)").matches){document.getElementById("modeHero").animate([{opacity:.72},{opacity:1}],{duration:280,easing:"ease-out"});shelfSections.slice(0,4).forEach((section,i)=>section.animate([{opacity:.35,transform:"translateY(8px)"},{opacity:1,transform:"translateY(0)"}],{duration:260+i*45,easing:"cubic-bezier(.2,.8,.2,1)"}));}
+  if(updateUrl){const url=new URL(window.location.href);url.hash="";if(mode==="hiring")url.searchParams.delete("mode");else url.searchParams.set("mode",mode);history.replaceState({mode},"",url);try{localStorage.setItem("productflix-mode",mode)}catch(_){}}
 }
-modeTabs.forEach(tab=>tab.addEventListener("click",()=>{applyMode(tab.dataset.mode);window.scrollTo({top:0,behavior:"smooth"});}));
+modeTabs.forEach(tab=>tab.addEventListener("click",()=>{applyMode(tab.dataset.mode);window.scrollTo({top:0,behavior:"auto"});}));
 const params=new URLSearchParams(window.location.search);
 const requestedMode=params.get("mode");
 // URL intent always wins. A bare homepage always starts in the Hiring cut,
@@ -250,12 +257,70 @@ const requestedMode=params.get("mode");
 const initialMode=modeConfig[requestedMode]?requestedMode:"hiring";
 applyMode(initialMode,{updateUrl:false,animate:false});
 
-document.querySelectorAll("[data-scroll-row]").forEach(button => {
-  button.addEventListener("click", () => {
-    const row = document.getElementById(button.dataset.scrollRow);
-    row?.scrollBy({ left: row.clientWidth * .72, behavior: "smooth" });
-  });
+// Use native links on project cards. Impact figures retain a short, optional preview.
+const routes = {
+  "doc-verify": "doc-verify.html",
+  "accounting-payments": "accounting-payments.html",
+  "title-automation": "title-automation.html",
+  "product-journey": "product-journey.html",
+  "reservation-system": "publicis-reservation.html",
+  "digital-manufacturing": "capgemini-iiot.html",
+  "assay": "assay.html",
+  "decision-simulator": "decision-simulator.html",
+  "ai-product-copilot": "ai-product-copilot.html",
+  "if-i-were-pm": "if-i-were-pm-chatgpt-memory.html",
+  "product-teardowns": "netflix-teardown.html",
+  "through-my-lens": "through-my-lens.html",
+  "passport-mode": "passport-mode.html",
+  "game-on": "game-on.html",
+  "worth-calories": "worth-the-calories.html",
+  "in-front-lens": "in-front-of-the-lens.html",
+  "payments-checkout": "payments-checkout.html",
+  "client-platform": "client-platform.html"
+};
+const menuButton = document.getElementById("menuButton");
+const menu = document.getElementById("mobileMenu");
+function setMenu(open) {
+  menu.hidden = !open;
+  menuButton.setAttribute("aria-expanded", String(open));
+}
+menuButton.addEventListener("click", () => setMenu(menu.hidden));
+document.addEventListener("click", event => {
+  if (!menuButton.contains(event.target)) setMenu(false);
 });
+document.addEventListener("focusin", event => {
+  if (!menu.contains(event.target) && event.target !== menuButton) setMenu(false);
+});
+document.querySelectorAll("[data-expand-row]").forEach(button => {
+  const row = document.getElementById(button.dataset.expandRow);
+  button.setAttribute("aria-controls", row.id);
+  function expand(open) {
+    row.classList.toggle("expanded", open);
+    button.setAttribute("aria-expanded", String(open));
+    button.textContent = open ? "Show less ↑" : "See all (" + row.children.length + ")";
+    row.scrollLeft = 0;
+  }
+  expand(false);
+  button.addEventListener("click", () => expand(!row.classList.contains("expanded")));
+});
+let returnTo;
+function openDialog(dialog, focusTarget) {
+  returnTo = document.activeElement;
+  document.querySelector("main").inert = true;
+  document.querySelector(".site-header").inert = true;
+  document.body.classList.add("body-locked");
+  dialog.hidden = false;
+  dialog.scrollTop = 0;
+  focusTarget.focus();
+}
+function closeDialog(dialog) {
+  if (dialog.hidden) return;
+  dialog.hidden = true;
+  document.querySelector("main").inert = false;
+  document.querySelector(".site-header").inert = false;
+  document.body.classList.remove("body-locked");
+  returnTo?.focus({preventScroll:true});
+}
 
 const modal = document.getElementById("quickModal");
 const backdrop = document.getElementById("modalBackdrop");
@@ -276,104 +341,61 @@ function openModal(id) {
     : p.accent === "green"
     ? "radial-gradient(circle at 70% 40%,rgba(68,193,133,.30),transparent 32%),linear-gradient(145deg,#0e1a15,#11151a)"
     : "radial-gradient(circle at 70% 40%,rgba(244,176,70,.35),transparent 32%),linear-gradient(145deg,#1b1711,#111820)";
-  modal.hidden = false; backdrop.hidden = false; document.body.classList.add("body-locked");
+  backdrop.hidden = false;
   document.getElementById("modalSecondary").textContent = "Back to Browsing";
   document.getElementById("modalSecondary").dataset.id = id;
-  document.getElementById("modalPrimary").textContent = id === "decision-simulator" ? "▶ Play Scenario" : id === "ai-product-copilot" ? "✦ Challenge an Assumption" : id === "if-i-were-pm" ? "Read Episode 01" : id === "product-teardowns" ? "Read Teardown" : id === "accounting-payments" ? "Explore Case Study" : id === "title-automation" ? "Explore Case Study" : id === "product-journey" ? "View Journey" : id === "reservation-system" ? "Explore Episode" : id === "digital-manufacturing" ? "Explore Episode" : id === "assay" ? "View Build Story" : id === "through-my-lens" ? "Open Gallery" : id === "passport-mode" ? "Enter Passport Mode" : id === "game-on" ? "Game On" : id === "worth-calories" ? "Open Food Stories" : id === "in-front-lens" ? "View Portraits" : "Explore Story";
-  modalClose.focus();
+  document.getElementById("modalPrimary").textContent = "Read case study →";
+  openDialog(modal, modalClose);
 }
-function closeModal(){ modal.hidden=true;backdrop.hidden=true;document.body.classList.remove("body-locked"); }
-modalClose.addEventListener("click",closeModal);backdrop.addEventListener("click",closeModal);
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeModal();closeSearch();}});
-document.querySelectorAll("[data-open]").forEach(el=>el.addEventListener("click",()=>openModal(el.dataset.open)));
-document.querySelectorAll("[data-id]").forEach(el=>{
-  el.addEventListener("click",()=>openModal(el.dataset.id));
-  el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openModal(el.dataset.id)}});
+function closeModal() {
+  closeDialog(modal);
+  backdrop.hidden = true;
+}
+modalClose.addEventListener("click",closeModal);
+backdrop.addEventListener("click",closeModal);
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    if (!menu.hidden) { setMenu(false); menuButton.focus(); }
+    closeModal();
+    closeSearch();
+  }
+  if (event.key === "Enter" && event.target === searchInput) {
+    searchResults.querySelector("a")?.click();
+    return;
+  }
+  if (event.key !== "Tab") return;
+  const dialog = [modal,searchOverlay].find(item => !item.hidden);
+  if (!dialog) return;
+  const targets = [...dialog.querySelectorAll("a[href],button,input")].filter(el => el.getClientRects().length);
+  const first = targets[0], last = targets[targets.length-1];
+  if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+  if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
 });
-document.getElementById("modalSecondary").addEventListener("click", closeModal);
-document.getElementById("modalPrimary").addEventListener("click",()=>{
-  const id = document.getElementById("modalSecondary").dataset.id;
-  if (id === "doc-verify") {
-    window.location.href = "doc-verify.html";
-    return;
-  }
-  if (id === "accounting-payments") {
-    window.location.href = "accounting-payments.html";
-    return;
-  }
-  if (id === "title-automation") {
-    window.location.href = "title-automation.html";
-    return;
-  }
-  if (id === "product-journey") {
-    window.location.href = "product-journey.html";
-    return;
-  }
-  if (id === "reservation-system") {
-    window.location.href = "publicis-reservation.html";
-    return;
-  }
-  if (id === "digital-manufacturing") {
-    window.location.href = "capgemini-iiot.html";
-    return;
-  }
-  if (id === "assay") {
-    window.location.href = "assay.html";
-    return;
-  }
-  if (id === "decision-simulator") {
-    window.location.href = "decision-simulator.html";
-    return;
-  }
-  if (id === "ai-product-copilot") {
-    window.location.href = "ai-product-copilot.html";
-    return;
-  }
-  if (id === "if-i-were-pm") {
-    window.location.href = "if-i-were-pm-chatgpt-memory.html";
-    return;
-  }
-  if (id === "product-teardowns") {
-    window.location.href = "netflix-teardown.html";
-    return;
-  }
-  if (id === "through-my-lens") {
-    window.location.href = "through-my-lens.html";
-    return;
-  }
-  if (id === "passport-mode") {
-    window.location.href = "passport-mode.html";
-    return;
-  }
-  if (id === "game-on") {
-    window.location.href = "game-on.html";
-    return;
-  }
-  if (id === "worth-calories") {
-    window.location.href = "worth-the-calories.html";
-    return;
-  }
-  if (id === "in-front-lens") {
-    window.location.href = "in-front-of-the-lens.html";
-    return;
-  }
-  const existing = document.querySelector(".modal-coming-soon");
-  if (!existing) document.getElementById("modalSummary").insertAdjacentHTML("afterend","<p class='modal-summary modal-coming-soon' style='color:#f2c66d'>This concept is still in the lab. Browse the live case studies and interactive experiences for the finished work.</p>");
+document.querySelectorAll("[data-open]").forEach(el => el.addEventListener("click", () => openModal(el.dataset.open)));
+document.getElementById("modalSecondary").addEventListener("click",closeModal);
+document.getElementById("modalPrimary").addEventListener("click", () => {
+  location.href = routes[document.getElementById("modalSecondary").dataset.id];
 });
 
 const searchOverlay=document.getElementById("searchOverlay");
 const searchInput=document.getElementById("searchInput");
 const searchResults=document.getElementById("searchResults");
-function openSearch(){searchOverlay.hidden=false;document.body.classList.add("body-locked");setTimeout(()=>searchInput.focus(),50);renderResults("");}
-function closeSearch(){if(!searchOverlay.hidden){searchOverlay.hidden=true;document.body.classList.remove("body-locked");}}
+function openSearch() {
+  searchInput.value = "";
+  renderResults("");
+  openDialog(searchOverlay,searchInput);
+}
+function closeSearch(){closeDialog(searchOverlay);}
 document.getElementById("searchButton").addEventListener("click",openSearch);
 document.getElementById("searchClose").addEventListener("click",closeSearch);
-document.getElementById("profileButton").addEventListener("click",()=>document.querySelector(".mode-bar").scrollIntoView({behavior:"smooth",block:"start"}));
+document.getElementById("profileButton").addEventListener("click",()=>document.querySelector(".mode-bar").scrollIntoView({block:"center"}));
 function renderResults(query){
   const q=query.toLowerCase().trim();
-  const entries=Object.entries(projects).filter(([id,p])=>!q||`${id} ${p.title} ${p.meta} ${p.summary}`.toLowerCase().includes(q)).slice(0,9);
-  searchResults.innerHTML=entries.length?entries.map(([id,p])=>`<button class="search-result" data-search-open="${id}"><strong>${p.title}</strong><span>${p.meta}</span></button>`).join(""):`<div class="search-empty">No product-market fit found. Try another search.</div>`;
-  document.querySelectorAll("[data-search-open]").forEach(b=>b.addEventListener("click",()=>{closeSearch();openModal(b.dataset.searchOpen)}));
+  const entries=Object.entries(projects).filter(([id,p])=>routes[id] && (!q||`${id} ${p.title} ${p.meta} ${p.summary}`.toLowerCase().includes(q)));
+  if (q) entries.sort(([,a],[,b]) =>
+    Number(b.title.toLowerCase().includes(q)) - Number(a.title.toLowerCase().includes(q))
+  );
+  searchResults.innerHTML=entries.length?entries.map(([id,p])=>`<a class="search-result" href="${routes[id]}"><strong>${p.title}</strong><span>${p.meta}</span></a>`).join(""):`<div class="search-empty">No product-market fit found. Try another search.</div>`;
 }
 searchInput.addEventListener("input",()=>renderResults(searchInput.value));
 document.querySelectorAll("[data-query]").forEach(b=>b.addEventListener("click",()=>{searchInput.value=b.dataset.query;renderResults(b.dataset.query)}));
@@ -386,20 +408,3 @@ const observer=new IntersectionObserver(entries=>{
 observed.forEach(s=>observer.observe(s));
 
 
-/* FEATURED_STORY_ROUTING_V1 */
-// Ensure Featured Work quick-view CTAs always open a real case-study page.
-document.addEventListener('click', function (event) {
-  const button = event.target && event.target.closest ? event.target.closest('#modalPrimary') : null;
-  if (!button) return;
-  const title = document.getElementById('modalTitle')?.textContent?.trim();
-  const storyRoutes = {
-    'Payments & Checkout': 'payments-checkout.html',
-    'Client Platform': 'client-platform.html',
-    'Title Workflow Automation': 'title-automation.html'
-  };
-  const target = storyRoutes[title];
-  if (!target) return;
-  event.preventDefault();
-  event.stopImmediatePropagation();
-  window.location.href = target;
-}, true);

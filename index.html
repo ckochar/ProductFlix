@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#090b0e" />
-  <title>ProductFlix — Chirag Kochar</title>
+  <title>Chirag Kochar | Senior Product Manager, AI &amp; Financial Platforms | ProductFlix</title>
   <meta name="description" content="Chirag Kochar, Senior Product Manager in Dallas–Fort Worth. Explore production AI, financial platforms and payments case studies." />
   <meta property="og:title" content="ProductFlix — Chirag Kochar | Senior Product Manager" />
-  <meta property="og:description" content="Products, AI experiments, product thinking and the work behind Chirag Kochar's product career." />
+  <meta property="og:description" content="Explore how Chirag cut document review time by 75% and helped generate $4.2M in incremental checkout revenue." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://productflix.vercel.app/" />
   <meta property="og:image" content="https://productflix.vercel.app/assets/photos/hero-cmu-light-suit.jpg" />
@@ -40,6 +40,13 @@
     </nav>
 
     <div class="header-actions">
+      <button id="menuButton" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+      <nav id="mobileMenu" aria-label="Mobile navigation" hidden>
+        <a href="#work">Featured work</a><a href="#metrics">Impact</a>
+        <a href="#think">Product thinking</a><a href="#build">Prototypes</a>
+        <a href="#life">Life</a><a href="#about">About Chirag</a>
+        <a href="resume.html">View resume</a><a href="mailto:ckochar@tepper.cmu.edu">Email me</a>
+      </nav>
       <button class="icon-button" id="searchButton" aria-label="Search ProductFlix" title="Search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.65a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/></svg>
       </button>
@@ -50,6 +57,7 @@
   <main>
     <section class="hero hero-title-feature mode-hero" id="modeHero" aria-labelledby="hero-title">
       <div class="hero-copy">
+        <div class="mobile-photo"><img src="assets/photos/navy-blazer.jpg" alt="Chirag Kochar"></div>
         <div class="eyebrow" id="heroEyebrow"><span>★</span> SENIOR PRODUCT MANAGER</div>
         <h1 id="hero-title"><span>CHIRAG</span> KOCHAR</h1>
         <p class="hero-description" id="heroDescription">I build AI and financial products that help teams verify mortgage documents, reconcile payments and simplify checkout.</p>
@@ -119,13 +127,14 @@
 
     <section class="mode-bar" id="discover" aria-label="Portfolio viewing mode">
       <div class="mode-bar-inner">
+        <label class="mobile-view">Portfolio view <select id="modeSelect"></select></label>
         <div class="mode-bar-label"><span>Viewing as:</span><strong id="activeModeLabel" class="sr-mode-label">Hiring Chirag</strong></div>
-        <div class="mode-tabs" role="tablist" aria-label="Choose a portfolio cut">
-          <button class="mode-tab is-active" data-mode="hiring" role="tab" aria-selected="true">Hiring Chirag</button>
-          <button class="mode-tab" data-mode="ai" role="tab" aria-selected="false">Product × AI</button>
-          <button class="mode-tab" data-mode="building" role="tab" aria-selected="false">Building</button>
-          <button class="mode-tab" data-mode="life" role="tab" aria-selected="false">Life</button>
-          <button class="mode-tab mode-tab-muted" data-mode="explore" role="tab" aria-selected="false">Just Explore</button>
+        <div class="mode-tabs" role="group" aria-label="Choose a portfolio cut">
+          <button class="mode-tab is-active" data-mode="hiring" aria-pressed="true">Hiring Chirag</button>
+          <button class="mode-tab" data-mode="ai" aria-pressed="false">Product × AI</button>
+          <button class="mode-tab" data-mode="building" aria-pressed="false">Building</button>
+          <button class="mode-tab" data-mode="life" aria-pressed="false">Life</button>
+          <button class="mode-tab mode-tab-muted" data-mode="explore" aria-pressed="false">Just Explore</button>
         </div>
         <p class="mode-bar-copy" id="modeDescription">Work, impact and career — the recruiter cut.</p>
       </div>
@@ -135,53 +144,55 @@
       <section class="section shelf-section" id="work" data-shelf="work">
         <div class="section-heading">
           <div><span class="section-kicker">Featured collection</span><h2>Featured Work</h2></div>
-          <button class="text-button" data-scroll-row="workRow">See all <span>→</span></button>
+          <button class="text-button" data-expand-row="workRow">See all <span>→</span></button>
         </div>
         <div class="poster-row poster-row-tall" id="workRow">
-          <article class="poster featured-poster" tabindex="0" data-id="accounting-payments" data-search="accounting payments vendor disbursements 500m finance reconciliation">
+          <a class="poster featured-poster" href="accounting-payments.html" data-id="accounting-payments" data-search="accounting payments vendor disbursements 500m finance reconciliation">
             <div class="poster-art featured-poster-art"><img src="assets/posters/accounting-payments.webp" alt="Accounting and vendor payments product poster" loading="lazy" decoding="async"></div>
-            <div class="poster-caption"><strong>Accounting & Payments</strong><span>Financial operations, reconciliation & payments</span></div>
-          </article>
+            <div class="poster-caption"><strong>Accounting & Payments</strong><span>23% shorter vendor payment cycles</span></div>
+          </a>
 
-          <article class="poster featured-poster" tabindex="0" data-id="doc-verify" data-search="doc verify ai mortgage document intelligence qc">
+          <a class="poster featured-poster" href="doc-verify.html" data-id="doc-verify" data-search="doc verify ai mortgage document intelligence qc">
             <div class="poster-art featured-poster-art"><img src="assets/posters/document-verification.webp" alt="Document verification product poster" loading="lazy" decoding="async"></div>
             <div class="poster-caption"><strong>Document Verification</strong><span>75% less review time · In production</span></div>
-          </article>
+          </a>
 
-          <article class="poster featured-poster" tabindex="0" data-id="payments-checkout" data-search="payments checkout publicis fintech conversion authorization reliability">
+          <a class="poster featured-poster" href="payments-checkout.html" data-id="payments-checkout" data-search="payments checkout publicis fintech conversion authorization reliability">
             <div class="poster-art featured-poster-art"><img src="assets/posters/payments-revenue.svg" alt="Payments and checkout product poster" loading="lazy" decoding="async"></div>
-            <div class="poster-caption"><strong>Payments & Checkout</strong><span>$4.2M incremental revenue · 40%→24% abandonment</span></div>
-          </article>
+            <div class="poster-caption"><strong>Payments & Checkout</strong><span>$4.2M incremental revenue · 40% → 24% abandonment</span></div>
+          </a>
 
-          <article class="poster featured-poster" tabindex="0" data-id="title-automation" data-search="title automation enterprise documents structured data ai">
+          <a class="poster featured-poster" href="title-automation.html" data-id="title-automation" data-search="title automation enterprise documents structured data ai">
             <div class="poster-art featured-poster-art"><img src="assets/posters/title-workflow-automation.webp" alt="Title workflow automation product poster" loading="lazy" decoding="async"></div>
             <div class="poster-caption"><strong>Title Workflow Automation</strong><span>$1.5M+ projected annual savings</span></div>
-          </article>
+          </a>
 
-          <article class="poster featured-poster" tabindex="0" data-id="assay" data-search="assay ai qc mortgage documents side project">
+          <a class="poster featured-poster" href="assay.html" data-id="assay" data-search="assay ai qc mortgage documents side project">
             <div class="poster-art featured-poster-art"><img src="assets/posters/assay.webp" alt="Assay AI document QC product poster" loading="lazy" decoding="async"></div>
             <div class="poster-caption"><strong>Assay</strong><span>AI-assisted document QC · Live prototype</span></div>
-          </article>
+          </a>
 
-          <article class="poster featured-poster" tabindex="0" data-id="client-platform" data-search="client platform enterprise mortgage workflow portal">
+          <a class="poster featured-poster" href="client-platform.html" data-id="client-platform" data-search="client platform enterprise mortgage workflow portal">
             <div class="poster-art featured-poster-art"><img src="assets/posters/client-platform.webp" alt="Client platform product poster" loading="lazy" decoding="async"></div>
-            <div class="poster-caption"><strong>Client Platform</strong><span>Tracking, visibility & workflow clarity</span></div>
-          </article>
+            <div class="poster-caption"><strong>Client Platform</strong><span>60% self-service · 40% fewer inquiries</span></div>
+          </a>
         </div>
       </section>
 
-      <section class="section shelf-section metrics-section" data-shelf="metrics">
+      <section class="section shelf-section metrics-section" id="metrics" data-shelf="metrics">
         <div class="section-heading">
           <div><span class="section-kicker">Evidence library</span><h2>Impact & Scale</h2></div>
-          <button class="text-button" data-scroll-row="metricRow">See all <span>→</span></button>
+          <button class="text-button" data-expand-row="metricRow">See all <span>→</span></button>
         </div>
         <div class="metric-row" id="metricRow">
-          <button class="metric-card" data-open="payments-checkout"><span class="metric-icon">↗</span><div><strong>$4.2M</strong><span>Incremental revenue · REALIZED</span></div></button>
-          <button class="metric-card" data-open="payments-checkout"><span class="metric-icon">↘</span><div><strong>40%→24%</strong><span>Checkout abandonment · REALIZED</span></div></button>
-          <button class="metric-card" data-open="accounting-payments"><span class="metric-icon">↘</span><div><strong>−30%</strong><span>Reconciliation effort · REALIZED</span></div></button>
-          <button class="metric-card" data-open="accounting-payments"><span class="metric-icon">◷</span><div><strong>−23%</strong><span>Vendor payment cycle · REALIZED</span></div></button>
+          <button class="metric-card" data-open="doc-verify"><span class="metric-icon">↘</span><div><strong>−75%</strong><span>Document review time</span></div></button>
+          <button class="metric-card" data-open="client-platform"><span class="metric-icon">↘</span><div><strong>−40%</strong><span>Support inquiries</span></div></button>
+          <button class="metric-card" data-open="payments-checkout"><span class="metric-icon">↗</span><div><strong>$4.2M</strong><span>Incremental revenue</span></div></button>
+          <button class="metric-card" data-open="payments-checkout"><span class="metric-icon">↘</span><div><strong>40%→24%</strong><span>Checkout abandonment</span></div></button>
+          <button class="metric-card" data-open="accounting-payments"><span class="metric-icon">↘</span><div><strong>−30%</strong><span>Reconciliation effort</span></div></button>
+          <button class="metric-card" data-open="accounting-payments"><span class="metric-icon">◷</span><div><strong>−23%</strong><span>Vendor payment cycle</span></div></button>
           <button class="metric-card" data-open="accounting-payments"><span class="metric-icon">◫</span><div><strong>$480K</strong><span>Revenue leakage identified</span></div></button>
-          <button class="metric-card" data-open="accounting-payments"><span class="metric-icon">◎</span><div><strong>$500M+</strong><span>Annual transaction flow · SCALE</span></div></button>
+          <button class="metric-card" data-open="accounting-payments"><span class="metric-icon">◎</span><div><strong>$500M+</strong><span>Annual transaction flow</span></div></button>
         </div>
       </section>
 
@@ -192,24 +203,24 @@
           <a class="text-button" href="product-journey.html">View full journey <span>→</span></a>
         </div>
         <div class="poster-row poster-row-wide" id="careerRow">
-          <article class="wide-card career-travel" tabindex="0" data-id="reservation-system" data-search="publicis reservation system travel hospitality booking payments checkout transaction platform">
+          <a class="wide-card career-travel" href="publicis-reservation.html" data-id="reservation-system" data-search="publicis reservation system travel hospitality booking payments checkout transaction platform">
             <div class="career-reservation-ui"><i></i><i></i><i></i><div class="reservation-route">NYC → LON</div></div>
             <div class="wide-overlay"></div>
             <div class="wide-copy"><h3>RESERVATIONS<br>AT SCALE</h3><p>Travel & Hospitality platform</p><span class="status status-blue">PUBLICIS</span></div>
             <div class="wide-caption"><strong>Reservation System</strong><span>Booking, checkout, payments & reliability</span></div>
-          </article>
-          <article class="wide-card career-iiot" tabindex="0" data-id="digital-manufacturing" data-search="capgemini digital manufacturing iiot mes fmcg plants industrial operations">
+          </a>
+          <a class="wide-card career-iiot" href="capgemini-iiot.html" data-id="digital-manufacturing" data-search="capgemini digital manufacturing iiot mes fmcg plants industrial operations">
             <div class="factory-grid"><i></i><i></i><i></i><i></i><div class="factory-pulse"></div></div>
             <div class="wide-overlay"></div>
             <div class="wide-copy"><h3>50+ PLANTS.<br>ONE DIGITAL THREAD.</h3><p>Digital Manufacturing / IIoT</p><span class="status status-blue">CAPGEMINI</span></div>
             <div class="wide-caption"><strong>Digital Manufacturing</strong><span>MES, IIoT & global operational transformation</span></div>
-          </article>
-          <article class="wide-card career-journey" tabindex="0" data-id="product-journey" data-search="product journey career capgemini publicis serviceLink systems transactions platforms ai">
+          </a>
+          <a class="wide-card career-journey" href="product-journey.html" data-id="product-journey" data-search="product journey career capgemini publicis serviceLink systems transactions platforms ai">
             <div class="career-bands"><span>SYSTEMS</span><span>TRANSACTIONS</span><span>PLATFORMS</span><span>AI</span></div>
             <div class="wide-overlay"></div>
             <div class="wide-copy"><h3>HOW I<br>GOT HERE</h3><p>Systems → Transactions → Platforms → AI</p><span class="status status-gold">JOURNEY</span></div>
             <div class="wide-caption"><strong>My Product Journey</strong><span>9+ years across systems, transactions, platforms & AI</span></div>
-          </article>
+          </a>
 </div>
       </section>
 
@@ -232,36 +243,36 @@
       <section class="section shelf-section" id="think" data-shelf="think">
         <div class="section-heading">
           <div><span class="section-kicker">Product brain</span><h2>How I Think</h2></div>
-          <button class="text-button" data-scroll-row="thinkRow">See all <span>→</span></button>
+          <button class="text-button" data-expand-row="thinkRow">See all <span>→</span></button>
         </div>
         <div class="poster-row poster-row-wide" id="thinkRow">
-          <article class="wide-card think-simulator" tabindex="0" data-id="decision-simulator" data-search="decision simulator you're the pm interactive ai product judgment">
+          <a class="wide-card think-simulator" href="decision-simulator.html" data-id="decision-simulator" data-search="decision simulator you're the pm interactive ai product judgment">
             <div class="wide-visual"><div class="decision-wall"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="person-silhouette"></div></div>
             <div class="wide-overlay"></div>
             <div class="wide-copy"><h3>YOU’RE<br>THE PM</h3><p>Accuracy 91% · Cost $0.24 · Human review 100%</p><span class="status status-gold">INTERACTIVE</span></div>
             <div class="wide-caption"><strong>Decision Simulator</strong><span>One decision changes everything.</span></div>
-          </article>
+          </a>
 
-          <article class="wide-card think-copilot" tabindex="0" data-id="ai-product-copilot" data-search="ai product copilot challenge thinking prd agent product management">
+          <a class="wide-card think-copilot" href="ai-product-copilot.html" data-id="ai-product-copilot" data-search="ai product copilot challenge thinking prd agent product management">
             <div class="wide-visual"><div class="copilot-lines"><span>Ask Why?</span><span>Alternatives</span><span>Risks</span><span>Evidence</span></div><div class="profile-orb"></div></div>
             <div class="wide-overlay"></div>
             <div class="wide-copy"><h3>DON’T WRITE MY PRD.<br><em>CHALLENGE IT.</em></h3><span class="status status-blue">PROTOTYPE</span></div>
             <div class="wide-caption"><strong>AI Product Copilot</strong><span>A critical thinking partner for better products</span></div>
-          </article>
+          </a>
 
-          <article class="wide-card think-pmfor" tabindex="0" data-id="if-i-were-pm" data-search="if i were pm strategy essays chatgpt linkedin google maps">
+          <a class="wide-card think-pmfor" href="if-i-were-pm-chatgpt-memory.html" data-id="if-i-were-pm" data-search="if i were pm strategy essays chatgpt linkedin google maps">
             <div class="wide-visual"><div class="chess-piece king">♛</div><div class="chess-piece pawn">♟</div></div>
             <div class="wide-overlay"></div>
             <div class="wide-copy"><h3>IF I WERE<br>PM FOR…</h3><p>Product strategy essays on real-world problems.</p><span class="status status-blue">SERIES</span></div>
             <div class="wide-caption"><strong>If I Were PM For...</strong><span>Product strategy essays on real-world problems</span></div>
-          </article>
+          </a>
 
-          <article class="wide-card think-teardown" tabindex="0" data-id="product-teardowns" data-search="product teardown netflix stripe ramp analysis ux">
+          <a class="wide-card think-teardown" href="netflix-teardown.html" data-id="product-teardowns" data-search="product teardown netflix stripe ramp analysis ux">
             <div class="wide-visual"><div class="bulb">◉</div><div class="scribbles">JTBD · Friction · Trust · Delight</div></div>
             <div class="wide-overlay"></div>
             <div class="wide-copy"><h3>WHY GREAT<br>PRODUCTS WORK</h3><span class="status status-blue">TEARDOWN</span></div>
             <div class="wide-caption"><strong>Product Teardowns</strong><span>Deconstructing products to learn what works</span></div>
-          </article>
+          </a>
         </div>
       </section>
 
@@ -280,25 +291,25 @@
       <section class="section shelf-section life-section" id="life" data-shelf="life">
         <div class="section-heading">
           <div><span class="section-kicker">Off the clock</span><h2>Beyond Product</h2></div>
-          <button class="text-button" data-scroll-row="lifeRow">See all <span>→</span></button>
+          <button class="text-button" data-expand-row="lifeRow">See all <span>→</span></button>
         </div>
         <div class="poster-row poster-row-life" id="lifeRow">
-          <article class="life-card life-lens real-life-card" tabindex="0" data-id="through-my-lens" data-search="photography through my lens travel photos stories" data-photo="assets/photos/boats-sunset-leaves.jpg">
+          <a class="life-card life-lens real-life-card" href="through-my-lens.html" data-id="through-my-lens" data-search="photography through my lens travel photos stories" data-photo="assets/photos/boats-sunset-leaves.jpg">
             <div class="life-bg real-life-bg"></div>
             <div class="life-shade"></div><div class="life-copy"><h3>THROUGH<br>MY LENS</h3><span>Photography</span></div><div class="life-caption"><strong>Through My Lens</strong><small>Photography, stories and perspectives</small></div>
-          </article>
-          <article class="life-card life-passport real-life-card" tabindex="0" data-id="passport-mode" data-search="passport mode travel road trips cities stargazing" data-photo="assets/photos/sunset-silhouette.jpg">
+          </a>
+          <a class="life-card life-passport real-life-card" href="passport-mode.html" data-id="passport-mode" data-search="passport mode travel road trips cities stargazing" data-photo="assets/photos/sunset-silhouette.jpg">
             <div class="life-bg real-life-bg"></div>
             <div class="life-shade"></div><div class="life-copy"><h3>PASSPORT<br>MODE</h3><span>Travel</span></div><div class="life-caption"><strong>Passport Mode</strong><small>Travel, places and people</small></div>
-          </article>
-          <article class="life-card life-game real-life-card" tabindex="0" data-id="game-on" data-search="sports badminton game on active" data-photo="assets/photos/pool.jpg">
+          </a>
+          <a class="life-card life-game real-life-card" href="game-on.html" data-id="game-on" data-search="sports badminton game on active" data-photo="assets/photos/pool.jpg">
             <div class="life-bg real-life-bg"></div>
             <div class="life-shade"></div><div class="life-copy"><h3>GAME<br>ON</h3><span>Sports</span></div><div class="life-caption"><strong>Game On</strong><small>Badminton, sports and staying active</small></div>
-          </article>
-          <article class="life-card life-food real-life-card" tabindex="0" data-id="worth-calories" data-search="food worth calories indian food cooking restaurants" data-photo="assets/photos/chai-maggi.jpg">
+          </a>
+          <a class="life-card life-food real-life-card" href="worth-the-calories.html" data-id="worth-calories" data-search="food worth calories indian food cooking restaurants" data-photo="assets/photos/chai-maggi.jpg">
             <div class="life-bg real-life-bg"></div>
             <div class="life-shade"></div><div class="life-copy"><h3>WORTH THE<br>CALORIES</h3><span>Food</span></div><div class="life-caption"><strong>Worth the Calories</strong><small>Food, flavours and great meals</small></div>
-          </article>
+          </a>
         </div>
       </section>
 
@@ -311,7 +322,8 @@
             <h2>I build products where complex systems, money and increasingly AI intersect.</h2>
           </div>
           <div class="about-copy">
-            <p>My career has moved from digital manufacturing and travel platforms to financial infrastructure and enterprise AI. The through-line is simple: make complicated workflows easier to understand, operate and scale.</p>
+            <p>At ServiceLink, I lead product work across mortgage operations and financial platforms. I work with Finance, Operations and Engineering to decide which steps we can automate and where a person needs to review the evidence.</p>
+            <p>I also mentor 3–4 junior product managers on prioritization, analytics and taking products from discovery through launch.</p>
             <p>Outside product, I’m usually planning a trip, playing badminton, photographing something, or debating whether the food stop is worth the detour.</p>
             <div class="about-links"><a href="product-journey.html">My product journey →</a><a href="receipts.html">Awards & credentials →</a><a href="resume.html">Resume →</a><a href="https://www.linkedin.com/in/datadriven-chiragkochar/" target="_blank" rel="noreferrer">LinkedIn →</a></div>
           </div>
