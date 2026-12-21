@@ -178,7 +178,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
  body[data-mode="hiring"] #modeHero{padding:24px 18px 20px;gap:17px;min-height:auto;grid-template-columns:minmax(0,1fr)}
  body[data-mode="hiring"] .hero-copy{position:relative;min-width:0}
  body[data-mode="hiring"] .mobile-photo{display:block;position:absolute;right:0;top:0;width:26%;max-width:112px;height:125px;border-radius:15px;overflow:hidden;background:#16191d}
- .mobile-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.8);transform-origin:50% 35%}
+ .mobile-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.74);transform-origin:53% 34%}
  body[data-mode="hiring"] #hero-title{font-size:clamp(40px,11vw,54px);margin:12px 0 16px;max-width:68%;line-height:.96}
  body[data-mode="hiring"] #hero-title span{display:block}
  body[data-mode="hiring"] #heroEyebrow{font-size:9px}
@@ -224,3 +224,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
  #discover .mobile-view{display:flex;align-items:center;justify-content:space-between;width:100%;color:#d7d7d7;font-size:13px}
  #modeSelect{min-height:42px;font:inherit;font-weight:700;background:#181715;color:var(--gold);padding:0 10px;border-radius:9px;border:1px solid #584a30}
 }
+
+/* Match the approved portrait framing at both hero sizes. */
+.hiring-portrait picture,.mobile-photo picture{display:block;width:100%;height:100%}
+.hiring-portrait img{object-position:50% 20%;filter:none}
+.hiring-portrait::after{background:linear-gradient(0deg,#060910bb,transparent 33%),linear-gradient(90deg,#080b1038,transparent 28%)}

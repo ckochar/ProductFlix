@@ -10,17 +10,18 @@
   <meta property="og:description" content="Explore how Chirag cut document review time by 75% and helped generate $4.2M in incremental checkout revenue." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://productflix.vercel.app/" />
-  <meta property="og:image" content="https://productflix.vercel.app/assets/photos/hero-cmu-light-suit.jpg" />
+  <meta property="og:image" content="https://productflix.vercel.app/assets/photos/chirag-800.webp" />
   <meta property="og:image:alt" content="Chirag Kochar, Senior Product Manager" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://productflix.vercel.app/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles-base.css">
   <link rel="stylesheet" href="styles.css" />
+  <template id="desktopFonts">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=optional" rel="stylesheet">
+  </template>
+  <script defer src="app.js"></script>
 </head>
-<body id="home">
+<body id="home" data-mode="hiring">
   <div class="ambient ambient-a" aria-hidden="true"></div>
   <div class="ambient ambient-b" aria-hidden="true"></div>
 
@@ -57,7 +58,7 @@
   <main>
     <section class="hero hero-title-feature mode-hero" id="modeHero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="mobile-photo"><img src="assets/photos/navy-blazer.jpg" alt="Chirag Kochar"></div>
+        <div class="mobile-photo"><picture><source media="(max-width:700px)" srcset="assets/photos/chirag-360.webp"><img src="assets/photos/chirag-800.webp" width="800" height="1000" alt="Chirag Kochar" fetchpriority="high" decoding="async"></picture></div>
         <div class="eyebrow" id="heroEyebrow"><span>★</span> SENIOR PRODUCT MANAGER</div>
         <h1 id="hero-title"><span>CHIRAG</span> KOCHAR</h1>
         <p class="hero-description" id="heroDescription">I build AI and financial products that help teams verify mortgage documents, reconcile payments and simplify checkout.</p>
@@ -75,7 +76,7 @@
 
       <div class="hero-art mode-visual-stage" id="modeVisual" aria-label="Visual representing the selected ProductFlix mode">
         <div class="mode-visual mode-visual-hiring">
-          <div class="hiring-portrait"><img src="assets/photos/navy-blazer.jpg" alt="Chirag Kochar, Senior Product Manager" fetchpriority="high" decoding="async"></div>
+          <div class="hiring-portrait"><picture><source media="(max-width:700px)" srcset="assets/photos/chirag-360.webp"><img src="assets/photos/chirag-800.webp" width="800" height="1000" alt="Chirag Kochar, Senior Product Manager" fetchpriority="high" decoding="async"></picture></div>
           <div class="hiring-glow"></div>
           <div class="hiring-card hiring-card-a"><small>DOCUMENT AI</small><strong>75%</strong><span>less review time</span></div>
           <div class="hiring-card hiring-card-b"><small>FINANCIAL PLATFORMS</small><strong>$500M+</strong><span>annual transaction volume</span></div>
@@ -153,7 +154,7 @@
           </a>
 
           <a class="poster featured-poster" href="doc-verify.html" data-id="doc-verify" data-search="doc verify ai mortgage document intelligence qc">
-            <div class="poster-art featured-poster-art"><img src="assets/posters/document-verification.webp" alt="Document verification product poster" loading="lazy" decoding="async"></div>
+            <div class="poster-art featured-poster-art"><img src="assets/posters/document-verification.webp" alt="Document verification product poster" loading="eager" fetchpriority="high" decoding="async"></div>
             <div class="poster-caption"><strong>Document Verification</strong><span>75% less review time · In production</span></div>
           </a>
 
@@ -316,7 +317,7 @@
 
       <section class="section about-section" id="about" data-shelf="about">
         <div class="about-shell about-shell-media">
-          <div class="about-photo"><img src="assets/photos/navy-blazer.jpg" alt="Chirag Kochar"></div>
+          <div class="about-photo"><picture><source media="(max-width:700px)" srcset="assets/photos/chirag-360.webp"><img src="assets/photos/chirag-800.webp" loading="lazy" decoding="async" width="800" height="1000" alt="Chirag Kochar"></picture></div>
           <div>
             <span class="section-kicker">About Chirag</span>
             <h2>I build products where complex systems, money and increasingly AI intersect.</h2>
@@ -370,6 +371,6 @@
     </div>
   </section>
 
-  <script src="app.js"></script>
+
 </body>
 </html>

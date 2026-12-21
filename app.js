@@ -408,3 +408,16 @@ const observer=new IntersectionObserver(entries=>{
 observed.forEach(s=>observer.observe(s));
 
 
+
+// Keep external font requests off the mobile startup path.
+const desktopFonts = window.matchMedia("(min-width:701px)");
+function loadDesktopFonts() {
+  if (!desktopFonts.matches) return;
+  const template = document.getElementById("desktopFonts");
+  if (template) {
+    document.head.append(template.content);
+    template.remove();
+  }
+}
+loadDesktopFonts();
+desktopFonts.addEventListener?.("change", loadDesktopFonts);
